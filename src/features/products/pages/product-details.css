@@ -1,0 +1,669 @@
+
+.pd-page {
+  padding: 24px;
+  color: #263445;
+}
+
+.pd-header,
+.pd-section-heading,
+.pd-variant-heading,
+.pd-variant-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pd-header {
+  margin-bottom: 24px;
+}
+
+.pd-header h2 {
+  margin: 12px 0 5px;
+  font-size: 25px;
+}
+
+.pd-header p,
+.pd-section-heading p {
+  margin: 0;
+  color: #788493;
+  font-size: 13px;
+}
+
+.pd-back-btn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #52677e;
+  cursor: pointer;
+}
+
+.pd-status,
+.pd-count,
+.pd-default-tag,
+.pd-primary-tag {
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #edf2f7;
+  color: #52677e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pd-status.active,
+.pd-primary-tag {
+  background: #e5f7ed;
+  color: #218653;
+}
+
+.pd-card {
+  margin-bottom: 22px;
+  padding: 24px;
+  border: 1px solid #e7ebf0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(30, 45, 65, 0.035);
+}
+
+.pd-section-heading {
+  margin-bottom: 22px;
+}
+
+.pd-section-heading h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.pd-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.pd-field label {
+  color: #526071;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pd-field input,
+.pd-field select,
+.pd-field textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #dce2e9;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  color: #263445;
+  font: inherit;
+  font-size: 13px;
+}
+
+.pd-field input:focus,
+.pd-field select:focus,
+.pd-field textarea:focus {
+  border-color: #4779b8;
+  box-shadow: 0 0 0 3px rgba(71, 121, 184, 0.1);
+}
+
+.pd-field textarea {
+  resize: vertical;
+}
+
+.pd-full {
+  grid-column: 1 / -1;
+}
+
+.pd-checkbox-field {
+  justify-content: end;
+}
+
+.pd-checkbox-field label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+}
+
+.pd-checkbox-field input {
+  width: 16px;
+  min-height: auto;
+}
+
+.pd-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.pd-actions button,
+.pd-variant-footer button {
+  padding: 11px 19px;
+  border: 0;
+  border-radius: 7px;
+  background: #315f95;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pd-actions button:disabled,
+.pd-variant-footer button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pd-upload-btn {
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: #315f95;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.pd-image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 16px;
+}
+
+.pd-image-item {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e5e9ef;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.pd-image-item img {
+  display: block;
+  width: 100%;
+  height: 155px;
+  object-fit: contain;
+  background: #f7f8fa;
+}
+
+.pd-primary-tag {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+}
+
+.pd-image-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 10px;
+}
+
+.pd-image-actions button {
+  padding: 7px 9px;
+  border: 1px solid #dce3eb;
+  border-radius: 5px;
+  background: #fff;
+  color: #52677e;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.pd-image-actions button.danger {
+  color: #c33d3d;
+  border-color: #f0d1d1;
+}
+
+.pd-variant-card {
+  margin-top: 16px;
+  padding: 19px;
+  border: 1px solid #e5e9ef;
+  border-radius: 10px;
+  background: #fcfdff;
+}
+
+.pd-variant-heading {
+  margin-bottom: 18px;
+}
+
+.pd-variant-heading h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.pd-variant-id {
+  color: #8993a0;
+  font-size: 11px;
+}
+
+.pd-default-tag {
+  background: #eaf1ff;
+  color: #315f95;
+}
+
+.pd-variant-footer {
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #e8edf2;
+  color: #647184;
+  font-size: 12px;
+}
+
+.pd-empty,
+.pd-loading {
+  padding: 35px;
+  text-align: center;
+  color: #8290a0;
+}
+
+.pd-alert {
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.pd-alert.error,
+.pd-error {
+  background: #fff0f0;
+  color: #bd3737;
+}
+
+.pd-alert.success {
+  background: #eaf8ef;
+  color: #218653;
+}
+
+@media (max-width: 700px) {
+  .pd-page {
+    padding: 14px;
+  }
+
+  .pd-card {
+    padding: 16px;
+  }
+
+  .pd-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-full {
+    grid-column: auto;
+  }
+
+  .pd-header {
+    align-items: flex-start;
+  }
+
+  .pd-image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+.pd-variant-heading-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pd-add-variant-btn {
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 7px;
+    background: #315f95;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pd-add-variant-btn:hover {
+    background: #244b79;
+}
+
+.pd-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(20, 30, 45, 0.58);
+}
+
+.pd-variant-modal {
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.pd-modal-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e8edf2;
+    background: #fff;
+}
+
+.pd-modal-header h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.pd-modal-header p {
+    margin: 0;
+    color: #788493;
+    font-size: 12px;
+}
+
+.pd-modal-close {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 6px;
+    background: #f0f2f5;
+    color: #526071;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.pd-modal-close:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pd-modal-body {
+    padding: 22px 24px;
+}
+
+.pd-modal-body h4 {
+    margin: 22px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #edf0f3;
+    color: #35465a;
+    font-size: 13px;
+}
+
+.pd-modal-body h4:first-child {
+    margin-top: 0;
+}
+
+.pd-modal-footer {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 24px;
+    border-top: 1px solid #e8edf2;
+    background: #fff;
+}
+
+.pd-cancel-btn,
+.pd-save-variant-btn {
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pd-cancel-btn {
+    border: 1px solid #dce2e9;
+    background: #fff;
+    color: #526071;
+}
+
+.pd-save-variant-btn {
+    border: 0;
+    background: #315f95;
+    color: #fff;
+}
+
+.pd-save-variant-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .pd-modal-overlay {
+        padding: 8px;
+    }
+
+    .pd-modal-body,
+    .pd-modal-header {
+        padding: 16px;
+    }
+
+    .pd-modal-footer {
+        padding: 12px 16px;
+    }
+
+    .pd-variant-heading-actions {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}
+
+
+.pd-variant-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pd-archive-btn {
+    background: #fff1f0;
+    color: #c0392b;
+    border: 1px solid #f1c5c0;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pd-archive-btn:hover {
+    background: #ffe2df;
+}
+
+.pd-archive-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Variant status filter and management actions */
+.pd-variant-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+    padding: 14px 16px;
+    border: 1px solid #eaecf0;
+    border-radius: 10px;
+    background: #fcfcfd;
+}
+
+.pd-variant-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pd-variant-filter label {
+    color: #344054;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pd-variant-filter select {
+    min-width: 160px;
+    padding: 9px 12px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    background: #fff;
+    color: #344054;
+}
+
+.pd-variant-result-count {
+    color: #667085;
+    font-size: 13px;
+}
+
+.pd-variant-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pd-variant-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.pd-variant-status.active {
+    color: #067647;
+    background: #dcfae6;
+}
+
+.pd-variant-status.inactive {
+    color: #b54708;
+    background: #fef0c7;
+}
+
+.pd-variant-status.archived {
+    color: #475467;
+    background: #eaecf0;
+}
+
+.pd-variant-card.is-archived {
+    border-style: dashed;
+    opacity: .88;
+}
+
+.pd-variant-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+.pd-stock-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    color: #475467;
+    font-size: 13px;
+}
+
+.pd-stock-summary strong {
+    color: #101828;
+}
+
+.pd-variant-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.pd-variant-actions button {
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pd-variant-actions button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.pd-default-btn {
+    color: #175cd3;
+    background: #eff8ff;
+}
+
+.pd-reactivate-btn {
+    color: #067647;
+    background: #dcfae6;
+}
+
+.pd-archive-btn {
+    color: #b42318;
+    background: #fef3f2;
+}
+
+.pd-save-variant-btn {
+    color: #fff;
+    background: #175cd3;
+}
+
+.pd-variant-card input:disabled,
+.pd-variant-card select:disabled {
+    color: #667085;
+    background: #f2f4f7;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .pd-variant-toolbar,
+    .pd-variant-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pd-variant-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pd-variant-filter select {
+        width: 100%;
+    }
+
+    .pd-variant-actions {
+        width: 100%;
+    }
+
+    .pd-variant-actions button {
+        flex: 1 1 auto;
+    }
+}
+
+

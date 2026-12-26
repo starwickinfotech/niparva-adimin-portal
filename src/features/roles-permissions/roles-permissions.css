@@ -1,0 +1,614 @@
+.rbac-page {
+  width: 100%;
+}
+
+.rbac-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rbac-heading h1 {
+  margin: 0;
+  color: #17233c;
+  font-size: 23px;
+}
+
+.rbac-heading p {
+  margin: 7px 0 0;
+  color: #929bad;
+  font-size: 13px;
+}
+
+.rbac-primary-btn,
+.rbac-secondary-btn {
+  min-height: 40px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rbac-primary-btn {
+  background: #3157d5;
+  color: white;
+}
+
+.rbac-primary-btn:hover:not(:disabled) {
+  background: #2447bd;
+}
+
+.rbac-secondary-btn {
+  background: white;
+  border-color: #e2e7ef;
+  color: #59667c;
+}
+
+.rbac-primary-btn:disabled,
+.rbac-secondary-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rbac-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.rbac-stat-card {
+  min-height: 95px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 11px;
+}
+
+.rbac-stat-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.rbac-stat-icon.blue {
+  background: #edf2ff;
+  color: #3157d5;
+}
+
+.rbac-stat-icon.green {
+  background: #e8f7ef;
+  color: #16845a;
+}
+
+.rbac-stat-icon.purple {
+  background: #f3edff;
+  color: #8254c7;
+}
+
+.rbac-stat-card span,
+.rbac-permission-summary span {
+  display: block;
+  margin-bottom: 6px;
+  color: #8994a7;
+  font-size: 11px;
+}
+
+.rbac-stat-card strong {
+  color: #1c2940;
+  font-size: 22px;
+}
+
+.rbac-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+}
+
+.rbac-toolbar {
+  min-height: 85px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.rbac-toolbar h3,
+.rbac-permission-toolbar h3 {
+  margin: 0;
+  color: #25324a;
+  font-size: 15px;
+}
+
+.rbac-toolbar p,
+.rbac-permission-toolbar p {
+  margin: 6px 0 0;
+  color: #929bad;
+  font-size: 12px;
+}
+
+.rbac-search {
+  width: 260px;
+  height: 39px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e2e7ef;
+  border-radius: 8px;
+  color: #929bad;
+}
+
+.rbac-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #27334a;
+  font-size: 12px;
+}
+
+.rbac-role-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rbac-role-card {
+  padding: 18px;
+  border: 1px solid #e8ecf2;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.rbac-role-card:hover {
+  border-color: #bdcbf5;
+  box-shadow: 0 5px 18px rgba(49, 87, 213, 0.06);
+}
+
+.rbac-role-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.rbac-role-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #edf2ff;
+  color: #3157d5;
+}
+
+.rbac-system,
+.rbac-custom {
+  padding: 5px 8px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.rbac-system {
+  background: #edf2ff;
+  color: #3157d5;
+}
+
+.rbac-custom {
+  background: #e8f7ef;
+  color: #16845a;
+}
+
+.rbac-role-card h3 {
+  margin: 17px 0 5px;
+  color: #25324a;
+  font-size: 15px;
+}
+
+.rbac-role-code {
+  color: #929bad;
+  font-size: 10px;
+}
+
+.rbac-role-card p {
+  min-height: 36px;
+  margin: 12px 0 16px;
+  color: #7e899c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.rbac-manage-btn {
+  width: 100%;
+  min-height: 36px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #dce4fb;
+  border-radius: 7px;
+  background: #f7f9ff;
+  color: #3157d5;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rbac-manage-btn:hover {
+  background: #edf2ff;
+}
+
+.rbac-refresh-row {
+  padding: 12px 20px;
+  border-top: 1px solid #edf0f5;
+}
+
+.rbac-refresh-row button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: #68758b;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.rbac-empty {
+  padding: 55px 20px;
+  text-align: center;
+  color: #929bad;
+  font-size: 13px;
+}
+
+.rbac-error,
+.rbac-success,
+.rbac-info {
+  margin: 15px 20px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.rbac-error {
+  background: #fff0f0;
+  color: #c43e3e;
+}
+
+.rbac-success {
+  background: #e8f7ef;
+  color: #16845a;
+}
+
+.rbac-info {
+  background: #edf2ff;
+  color: #3157d5;
+}
+
+.rbac-back-btn {
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  color: #68758b;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.rbac-permission-summary {
+  margin-bottom: 20px;
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 10px;
+}
+
+.rbac-permission-summary strong {
+  color: #25324a;
+  font-size: 15px;
+}
+
+.rbac-permission-toolbar {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rbac-permission-groups {
+  display: grid;
+  gap: 16px;
+}
+
+.rbac-permission-group {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 11px;
+}
+
+.rbac-group-header {
+  min-height: 65px;
+  padding: 13px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fafbfd;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.rbac-group-header h3 {
+  margin: 0 0 5px;
+  color: #344158;
+  font-size: 12px;
+}
+
+.rbac-group-header span {
+  color: #929bad;
+  font-size: 10px;
+}
+
+.rbac-group-header button {
+  border: 0;
+  background: transparent;
+  color: #3157d5;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rbac-group-header button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rbac-permission-list {
+  padding: 8px 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+}
+
+.rbac-permission-item {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-bottom: 1px solid #f0f2f6;
+  cursor: pointer;
+}
+
+.rbac-permission-item:last-child {
+  border-bottom: 0;
+}
+
+.rbac-permission-item input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rbac-custom-checkbox {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #cbd3e0;
+  border-radius: 5px;
+  color: white;
+}
+
+.rbac-permission-item.selected .rbac-custom-checkbox {
+  border-color: #3157d5;
+  background: #3157d5;
+}
+
+.rbac-permission-text strong {
+  display: block;
+  color: #45536a;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rbac-permission-text small {
+  display: block;
+  margin-top: 4px;
+  color: #929bad;
+  font-size: 10px;
+}
+
+.rbac-permission-item input:disabled + .rbac-custom-checkbox {
+  opacity: 0.6;
+}
+
+.rbac-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  padding: 20px;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 23, 42, 0.48);
+}
+
+.rbac-modal {
+  width: 100%;
+  max-width: 470px;
+  overflow: hidden;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.18);
+}
+
+.rbac-modal-header {
+  min-height: 75px;
+  padding: 17px 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.rbac-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rbac-modal-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #edf2ff;
+  color: #3157d5;
+}
+
+.rbac-modal-title h2 {
+  margin: 0;
+  color: #25324a;
+  font-size: 15px;
+}
+
+.rbac-modal-title p {
+  margin: 5px 0 0;
+  color: #929bad;
+  font-size: 11px;
+}
+
+.rbac-close-btn {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #7b8799;
+  cursor: pointer;
+}
+
+.rbac-modal-body {
+  padding: 20px 21px;
+}
+
+.rbac-field {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.rbac-field span {
+  display: block;
+  margin-bottom: 7px;
+  color: #45536a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rbac-field input,
+.rbac-field textarea {
+  width: 100%;
+  padding: 11px 12px;
+  outline: none;
+  border: 1px solid #e0e5ed;
+  border-radius: 7px;
+  background: white;
+  color: #27334a;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.rbac-field input {
+  height: 42px;
+}
+
+.rbac-field textarea {
+  resize: vertical;
+}
+
+.rbac-field input:focus,
+.rbac-field textarea:focus {
+  border-color: #6b88e8;
+  box-shadow: 0 0 0 3px rgba(49, 87, 213, 0.08);
+}
+
+.rbac-field small {
+  display: block;
+  margin-top: 6px;
+  color: #929bad;
+  font-size: 10px;
+}
+
+.rbac-modal-footer {
+  padding: 15px 21px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid #edf0f5;
+}
+
+@media (max-width: 1000px) {
+  .rbac-role-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .rbac-heading,
+  .rbac-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .rbac-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .rbac-role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rbac-search {
+    width: 100%;
+  }
+
+  .rbac-permission-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .rbac-permission-list {
+    grid-template-columns: 1fr;
+  }
+
+  .permission-heading .rbac-primary-btn {
+    width: 100%;
+  }
+}
